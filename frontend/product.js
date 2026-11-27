@@ -7,18 +7,6 @@
 
 
 // =====================================================
-// API CONFIGURATION
-// =====================================================
-
-"use strict";
-
-// =====================================================
-// BUY NEST - PRODUCT PAGE + MULTILINGUAL AI ASSISTANT
-// Supported languages: English, Hindi, Telugu
-// =====================================================
-
-
-// =====================================================
 // API CONFIGURATION — LOCAL + CLOUD
 // =====================================================
 
@@ -45,6 +33,7 @@ const AI_API_URL =
 
 const PRODUCT_DETAILS_PAGE = "product-details.html";
 const PRODUCTS_PAGE = "products.html";
+
 
 // =====================================================
 // HTML ELEMENTS
@@ -87,12 +76,12 @@ let categoryRequestVersion = 0;
 // =====================================================
 
 const AI_LANGUAGES = {
+
     en: {
         name: "English",
         speechCode: "en-IN",
 
-        greeting:
-            "Hello! Welcome to BuyNest. 👋",
+        greeting: "Hello! Welcome to BuyNest. 👋",
 
         introduction:
             "What are you looking for today? I can help you find products by name, category, or price.",
@@ -100,44 +89,25 @@ const AI_LANGUAGES = {
         example:
             "For example: Show me phones below ₹20,000.",
 
-        placeholder:
-            "Ask me what you want...",
+        placeholder: "Ask me what you want...",
+        send: "Send",
+        searching: "Searching...",
 
-        send:
-            "Send",
+        suggestionsTitle: "Try asking:",
 
-        searching:
-            "Searching...",
+        allCategories: "All Categories",
+        sortBy: "Sort By",
 
-        suggestionsTitle:
-            "Try asking:",
+        priceLow: "Price: Low to High",
+        priceHigh: "Price: High to Low",
 
-        allCategories:
-            "All Categories",
+        nameAZ: "Name: A to Z",
+        nameZA: "Name: Z to A",
 
-        sortBy:
-            "Sort By",
+        loading: "Loading products...",
+        loadingCategory: "Loading category products...",
 
-        priceLow:
-            "Price: Low to High",
-
-        priceHigh:
-            "Price: High to Low",
-
-        nameAZ:
-            "Name: A to Z",
-
-        nameZA:
-            "Name: Z to A",
-
-        loading:
-            "Loading products...",
-
-        loadingCategory:
-            "Loading category products...",
-
-        noProducts:
-            "No matching products found.",
+        noProducts: "No matching products found.",
 
         reset:
             "Showing all BuyNest products again. 🛍️",
@@ -175,20 +145,12 @@ const AI_LANGUAGES = {
         categoryError:
             "Unable to load products for this category.",
 
-        viewProduct:
-            "View Product",
+        viewProduct: "View Product",
+        viewDetails: "View Details",
 
-        viewDetails:
-            "View Details",
-
-        addToCart:
-            "Add to Cart",
-
-        adding:
-            "Adding...",
-
-        added:
-            "Added ✓",
+        addToCart: "Add to Cart",
+        adding: "Adding...",
+        added: "Added ✓",
 
         loginRequired:
             "Please log in to add products to your cart.",
@@ -199,15 +161,14 @@ const AI_LANGUAGES = {
         addCartError:
             "Unable to add this product to the cart. Please try again.",
 
-        priceUnavailable:
-            "Price unavailable",
+        priceUnavailable: "Price unavailable",
 
         chatFooter:
             "Product recommendations are based on BuyNest's product data.",
 
-        listeningLabel:
-            "Listening..."
+        listeningLabel: "Listening..."
     },
+
 
     hi: {
         name: "हिन्दी",
@@ -225,38 +186,22 @@ const AI_LANGUAGES = {
         placeholder:
             "बताइए, आपको क्या चाहिए...",
 
-        send:
-            "भेजें",
+        send: "भेजें",
+        searching: "खोज रहे हैं...",
 
-        searching:
-            "खोज रहे हैं...",
+        suggestionsTitle: "यह पूछकर देखें:",
 
-        suggestionsTitle:
-            "यह पूछकर देखें:",
+        allCategories: "सभी श्रेणियाँ",
+        sortBy: "क्रमबद्ध करें",
 
-        allCategories:
-            "सभी श्रेणियाँ",
+        priceLow: "कम से अधिक कीमत",
+        priceHigh: "अधिक से कम कीमत",
 
-        sortBy:
-            "क्रमबद्ध करें",
+        nameAZ: "नाम: A से Z",
+        nameZA: "नाम: Z से A",
 
-        priceLow:
-            "कम से अधिक कीमत",
-
-        priceHigh:
-            "अधिक से कम कीमत",
-
-        nameAZ:
-            "नाम: A से Z",
-
-        nameZA:
-            "नाम: Z से A",
-
-        loading:
-            "उत्पाद लोड हो रहे हैं...",
-
-        loadingCategory:
-            "श्रेणी के उत्पाद लोड हो रहे हैं...",
+        loading: "उत्पाद लोड हो रहे हैं...",
+        loadingCategory: "श्रेणी के उत्पाद लोड हो रहे हैं...",
 
         noProducts:
             "कोई मेल खाने वाला उत्पाद नहीं मिला।",
@@ -297,20 +242,12 @@ const AI_LANGUAGES = {
         categoryError:
             "इस श्रेणी के उत्पाद लोड नहीं हो सके।",
 
-        viewProduct:
-            "उत्पाद देखें",
+        viewProduct: "उत्पाद देखें",
+        viewDetails: "विवरण देखें",
 
-        viewDetails:
-            "विवरण देखें",
-
-        addToCart:
-            "कार्ट में जोड़ें",
-
-        adding:
-            "जोड़ा जा रहा है...",
-
-        added:
-            "जोड़ दिया गया ✓",
+        addToCart: "कार्ट में जोड़ें",
+        adding: "जोड़ा जा रहा है...",
+        added: "जोड़ दिया गया ✓",
 
         loginRequired:
             "उत्पाद को कार्ट में जोड़ने के लिए कृपया लॉगिन करें।",
@@ -321,15 +258,14 @@ const AI_LANGUAGES = {
         addCartError:
             "उत्पाद कार्ट में नहीं जुड़ पाया। कृपया फिर से प्रयास करें।",
 
-        priceUnavailable:
-            "कीमत उपलब्ध नहीं है",
+        priceUnavailable: "कीमत उपलब्ध नहीं है",
 
         chatFooter:
             "उत्पाद सुझाव BuyNest के उत्पाद डेटा पर आधारित हैं।",
 
-        listeningLabel:
-            "सुन रहा हूँ..."
+        listeningLabel: "सुन रहा हूँ..."
     },
+
 
     te: {
         name: "తెలుగు",
@@ -347,38 +283,22 @@ const AI_LANGUAGES = {
         placeholder:
             "మీకు ఏమి కావాలో అడగండి...",
 
-        send:
-            "పంపండి",
+        send: "పంపండి",
+        searching: "వెతుకుతున్నాం...",
 
-        searching:
-            "వెతుకుతున్నాం...",
+        suggestionsTitle: "ఇలా అడగండి:",
 
-        suggestionsTitle:
-            "ఇలా అడగండి:",
+        allCategories: "అన్ని కేటగిరీలు",
+        sortBy: "క్రమబద్ధీకరించండి",
 
-        allCategories:
-            "అన్ని కేటగిరీలు",
+        priceLow: "తక్కువ ధర నుండి ఎక్కువ ధర",
+        priceHigh: "ఎక్కువ ధర నుండి తక్కువ ధర",
 
-        sortBy:
-            "క్రమబద్ధీకరించండి",
+        nameAZ: "పేరు: A నుండి Z",
+        nameZA: "పేరు: Z నుండి A",
 
-        priceLow:
-            "తక్కువ ధర నుండి ఎక్కువ ధర",
-
-        priceHigh:
-            "ఎక్కువ ధర నుండి తక్కువ ధర",
-
-        nameAZ:
-            "పేరు: A నుండి Z",
-
-        nameZA:
-            "పేరు: Z నుండి A",
-
-        loading:
-            "ఉత్పత్తులు లోడ్ అవుతున్నాయి...",
-
-        loadingCategory:
-            "కేటగిరీ ఉత్పత్తులు లోడ్ అవుతున్నాయి...",
+        loading: "ఉత్పత్తులు లోడ్ అవుతున్నాయి...",
+        loadingCategory: "కేటగిరీ ఉత్పత్తులు లోడ్ అవుతున్నాయి...",
 
         noProducts:
             "సరిపోలే ఉత్పత్తులు ఏవీ కనుగొనబడలేదు.",
@@ -419,20 +339,12 @@ const AI_LANGUAGES = {
         categoryError:
             "ఈ కేటగిరీ ఉత్పత్తులను లోడ్ చేయలేకపోయాము.",
 
-        viewProduct:
-            "ఉత్పత్తిని చూడండి",
+        viewProduct: "ఉత్పత్తిని చూడండి",
+        viewDetails: "వివరాలు చూడండి",
 
-        viewDetails:
-            "వివరాలు చూడండి",
-
-        addToCart:
-            "కార్ట్‌లో చేర్చండి",
-
-        adding:
-            "చేర్చుతున్నాం...",
-
-        added:
-            "చేర్చబడింది ✓",
+        addToCart: "కార్ట్‌లో చేర్చండి",
+        adding: "చేర్చుతున్నాం...",
+        added: "చేర్చబడింది ✓",
 
         loginRequired:
             "ఉత్పత్తులను కార్ట్‌లో చేర్చడానికి దయచేసి లాగిన్ అవ్వండి.",
@@ -443,14 +355,12 @@ const AI_LANGUAGES = {
         addCartError:
             "ఉత్పత్తిని కార్ట్‌లో చేర్చలేకపోయాము. దయచేసి మళ్లీ ప్రయత్నించండి.",
 
-        priceUnavailable:
-            "ధర అందుబాటులో లేదు",
+        priceUnavailable: "ధర అందుబాటులో లేదు",
 
         chatFooter:
             "ఉత్పత్తి సూచనలు BuyNest ఉత్పత్తుల డేటా ఆధారంగా ఉంటాయి.",
 
-        listeningLabel:
-            "వింటున్నాను..."
+        listeningLabel: "వింటున్నాను..."
     }
 };
 
@@ -485,6 +395,7 @@ function getSpeechLanguage() {
 // =====================================================
 
 function updateAssistantLanguage() {
+
     if (!aiLanguage) {
         return;
     }
@@ -512,15 +423,11 @@ function updateAssistantLanguage() {
     );
 
     if (suggestionsTitle) {
-        suggestionsTitle.textContent =
-            text.suggestionsTitle;
+        suggestionsTitle.textContent = text.suggestionsTitle;
     }
 
-    const suggestionButtons = document.querySelectorAll(
-        "[data-ai-message]"
-    );
-
     const translatedSuggestions = {
+
         en: [
             "Products below ₹50,000",
             "Phones below ₹20,000",
@@ -543,28 +450,31 @@ function updateAssistantLanguage() {
         ]
     };
 
+    const suggestionButtons = document.querySelectorAll(
+        "[data-ai-message]"
+    );
+
     suggestionButtons.forEach((button, index) => {
+
         if (translatedSuggestions[language][index]) {
             button.textContent =
                 translatedSuggestions[language][index];
         }
+
     });
 
-    const footer = document.querySelector(
-        ".ai-chat-footer"
-    );
+    const footer = document.querySelector(".ai-chat-footer");
 
     if (footer) {
         footer.textContent = text.chatFooter;
     }
 
-    // Change the initial greeting only if the conversation
-    // contains just the initial assistant message.
     if (
         aiChatMessages &&
         aiChatMessages.children.length === 1 &&
         aiChatMessages.firstElementChild?.dataset.initialGreeting === "true"
     ) {
+
         const bubble = aiChatMessages.firstElementChild;
 
         bubble.replaceChildren();
@@ -574,11 +484,13 @@ function updateAssistantLanguage() {
             text.introduction,
             text.example
         ].forEach(message => {
+
             const paragraph = document.createElement("p");
 
             paragraph.textContent = message;
 
             bubble.appendChild(paragraph);
+
         });
     }
 }
@@ -602,6 +514,7 @@ function getProductName(product) {
 }
 
 function getProductPrice(product) {
+
     const value = Number(product?.price);
 
     return Number.isFinite(value) ? value : null;
@@ -621,6 +534,7 @@ function getProductImage(product) {
 // =====================================================
 
 function getProductCategory(product) {
+
     const category = product?.category;
 
     if (typeof category === "string") {
@@ -628,6 +542,7 @@ function getProductCategory(product) {
     }
 
     if (category && typeof category === "object") {
+
         const name =
             category.name ??
             category.categoryName ??
@@ -652,6 +567,7 @@ function getProductCategory(product) {
     const categoryId = getProductCategoryId(product);
 
     if (categoryId) {
+
         const matchingCategory = allCategories.find(
             category =>
                 String(category.id) === String(categoryId)
@@ -665,10 +581,13 @@ function getProductCategory(product) {
     return "";
 }
 
+
 function getProductCategoryId(product) {
+
     const category = product?.category;
 
     if (category && typeof category === "object") {
+
         const id =
             category.id ??
             category.categoryId ??
@@ -696,6 +615,7 @@ function getProductCategoryId(product) {
 // =====================================================
 
 function formatPrice(price) {
+
     if (price === null || price === undefined) {
         return getLanguageText("priceUnavailable");
     }
@@ -719,6 +639,7 @@ function formatPrice(price) {
 // =====================================================
 
 function getProductArray(responseData) {
+
     if (Array.isArray(responseData)) {
         return responseData;
     }
@@ -753,12 +674,14 @@ function getProductArray(responseData) {
 // =====================================================
 
 async function loadCategories() {
+
     if (!categorySelect) {
         console.error("Category dropdown was not found.");
         return;
     }
 
     try {
+
         const response = await fetch(CATEGORY_API_URL);
 
         if (!response.ok) {
@@ -797,6 +720,7 @@ async function loadCategories() {
         categorySelect.appendChild(defaultOption);
 
         allCategories.forEach(category => {
+
             const option = document.createElement("option");
 
             option.value = String(category.id);
@@ -806,6 +730,7 @@ async function loadCategories() {
             option.dataset.categoryName = category.name;
 
             categorySelect.appendChild(option);
+
         });
 
         if (
@@ -822,6 +747,7 @@ async function loadCategories() {
         );
 
     } catch (error) {
+
         console.error(
             "Unable to load categories:",
             error
@@ -835,6 +761,7 @@ async function loadCategories() {
 // =====================================================
 
 async function loadProducts() {
+
     if (!productGrid) {
         console.error("Product grid was not found.");
         return;
@@ -850,6 +777,7 @@ async function loadProducts() {
     productGrid.appendChild(loading);
 
     try {
+
         const response = await fetch(PRODUCT_API_URL);
 
         if (!response.ok) {
@@ -876,6 +804,7 @@ async function loadProducts() {
         );
 
     } catch (error) {
+
         console.error(
             "Unable to load products:",
             error
@@ -898,6 +827,7 @@ async function loadProducts() {
 // =====================================================
 
 async function fetchProductsByCategory(categoryId) {
+
     const response = await fetch(
         `${PRODUCTS_BY_CATEGORY_URL}/${encodeURIComponent(categoryId)}`
     );
@@ -917,6 +847,7 @@ async function fetchProductsByCategory(categoryId) {
 // =====================================================
 
 async function filterProductsByCategory(categoryId) {
+
     const requestVersion = ++categoryRequestVersion;
 
     aiFilteredProducts = null;
@@ -926,6 +857,7 @@ async function filterProductsByCategory(categoryId) {
     }
 
     if (!categoryId) {
+
         displayedProducts = [...allProducts];
 
         applySearchAndSort(displayedProducts);
@@ -939,6 +871,7 @@ async function filterProductsByCategory(categoryId) {
     );
 
     if (!selectedCategory) {
+
         console.warn(
             "Selected category was not found:",
             categoryId
@@ -957,6 +890,7 @@ async function filterProductsByCategory(categoryId) {
     productGrid.appendChild(loading);
 
     try {
+
         const categoryProducts =
             await fetchProductsByCategory(categoryId);
 
@@ -969,6 +903,7 @@ async function filterProductsByCategory(categoryId) {
         applySearchAndSort(categoryProducts);
 
     } catch (error) {
+
         console.error(
             "Unable to filter products by category:",
             error
@@ -995,6 +930,7 @@ async function filterProductsByCategory(categoryId) {
 // =====================================================
 
 function renderProducts(products) {
+
     if (!productGrid) {
         return;
     }
@@ -1002,6 +938,7 @@ function renderProducts(products) {
     productGrid.replaceChildren();
 
     if (!Array.isArray(products) || products.length === 0) {
+
         const message = document.createElement("p");
 
         message.className = "no-products-message";
@@ -1017,6 +954,7 @@ function renderProducts(products) {
     displayedProducts = [...products];
 
     products.forEach(product => {
+
         const card = document.createElement("article");
 
         card.className = "product-card";
@@ -1027,7 +965,9 @@ function renderProducts(products) {
         const imageUrl = getProductImage(product);
         const categoryName = getProductCategory(product);
 
+
         // PRODUCT IMAGE
+
         const imageLink = document.createElement("a");
 
         imageLink.className = "product-image-link";
@@ -1043,9 +983,11 @@ function renderProducts(products) {
         image.loading = "lazy";
 
         if (imageUrl) {
+
             image.src = imageUrl;
 
             image.addEventListener("error", () => {
+
                 image.style.display = "none";
 
                 const placeholder =
@@ -1061,6 +1003,7 @@ function renderProducts(products) {
             }, { once: true });
 
         } else {
+
             image.style.display = "none";
 
             const placeholder =
@@ -1076,7 +1019,9 @@ function renderProducts(products) {
 
         imageLink.appendChild(image);
 
+
         // PRODUCT DETAILS
+
         const details = document.createElement("div");
 
         details.className = "product-details";
@@ -1096,7 +1041,9 @@ function renderProducts(products) {
         price.className = "product-price";
         price.textContent = formatPrice(productPrice);
 
+
         // VIEW DETAILS
+
         const viewButton = document.createElement("a");
 
         viewButton.className = "view-product-button";
@@ -1106,7 +1053,9 @@ function renderProducts(products) {
             ? `${PRODUCT_DETAILS_PAGE}?id=${encodeURIComponent(productId)}`
             : PRODUCTS_PAGE;
 
+
         // ADD TO CART
+
         const addToCartButton =
             document.createElement("button");
 
@@ -1115,10 +1064,12 @@ function renderProducts(products) {
         addToCartButton.textContent = getLanguageText("addToCart");
 
         addToCartButton.addEventListener("click", async () => {
+
             await addProductToCart(
                 product,
                 addToCartButton
             );
+
         });
 
         details.append(
@@ -1132,6 +1083,7 @@ function renderProducts(products) {
         card.append(imageLink, details);
 
         productGrid.appendChild(card);
+
     });
 }
 
@@ -1141,6 +1093,7 @@ function renderProducts(products) {
 // =====================================================
 
 function applySearchAndSort(products) {
+
     const searchTerm = searchInput
         ? searchInput.value.trim().toLowerCase()
         : "";
@@ -1148,7 +1101,9 @@ function applySearchAndSort(products) {
     let filteredProducts = [...products];
 
     if (searchTerm) {
+
         filteredProducts = filteredProducts.filter(product => {
+
             const name =
                 getProductName(product).toLowerCase();
 
@@ -1161,6 +1116,7 @@ function applySearchAndSort(products) {
             return name.includes(searchTerm) ||
                 category.includes(searchTerm) ||
                 description.includes(searchTerm);
+
         });
     }
 
@@ -1172,12 +1128,15 @@ function applySearchAndSort(products) {
     renderProducts(filteredProducts);
 }
 
+
 async function applyNormalProductFilters() {
+
     const selectedCategoryId = categorySelect
         ? categorySelect.value
         : "";
 
     if (selectedCategoryId) {
+
         await filterProductsByCategory(selectedCategoryId);
 
         return;
@@ -1194,9 +1153,11 @@ async function applyNormalProductFilters() {
 // =====================================================
 
 function sortProductList(products, sortValue) {
+
     const sortedProducts = [...products];
 
     switch (sortValue) {
+
         case "priceLow":
         case "priceLowToHigh":
         case "price-asc":
@@ -1208,6 +1169,7 @@ function sortProductList(products, sortValue) {
             );
 
             break;
+
 
         case "priceHigh":
         case "priceHighToLow":
@@ -1221,6 +1183,7 @@ function sortProductList(products, sortValue) {
 
             break;
 
+
         case "nameAZ":
         case "name-asc":
 
@@ -1231,6 +1194,7 @@ function sortProductList(products, sortValue) {
             );
 
             break;
+
 
         case "nameZA":
         case "name-desc":
@@ -1253,18 +1217,26 @@ function sortProductList(products, sortValue) {
 // =====================================================
 
 if (searchButton) {
+
     searchButton.addEventListener("click", () => {
+
         applyNormalProductFilters();
+
     });
 }
 
+
 if (searchInput) {
+
     searchInput.addEventListener("keydown", event => {
+
         if (event.key === "Enter") {
+
             event.preventDefault();
 
             applyNormalProductFilters();
         }
+
     });
 }
 
@@ -1274,14 +1246,21 @@ if (searchInput) {
 // =====================================================
 
 if (categorySelect) {
+
     categorySelect.addEventListener("change", () => {
+
         filterProductsByCategory(categorySelect.value);
+
     });
 }
 
+
 if (sortSelect) {
+
     sortSelect.addEventListener("change", () => {
+
         if (Array.isArray(aiFilteredProducts)) {
+
             renderProducts(
                 sortProductList(
                     aiFilteredProducts,
@@ -1297,10 +1276,15 @@ if (sortSelect) {
             : "";
 
         if (selectedCategoryId) {
+
             filterProductsByCategory(selectedCategoryId);
+
         } else {
+
             applySearchAndSort(allProducts);
+
         }
+
     });
 }
 
@@ -1310,6 +1294,7 @@ if (sortSelect) {
 // =====================================================
 
 async function applyCategoryFromURL() {
+
     const params = new URLSearchParams(
         window.location.search
     );
@@ -1324,6 +1309,7 @@ async function applyCategoryFromURL() {
     let selectedCategoryId = categoryId;
 
     if (!selectedCategoryId && categoryNameFromURL) {
+
         const matchingCategory = allCategories.find(
             category =>
                 category.name.trim().toLowerCase() ===
@@ -1336,10 +1322,13 @@ async function applyCategoryFromURL() {
     }
 
     if (selectedCategoryId && categorySelect) {
+
         categorySelect.value = selectedCategoryId;
 
         if (categorySelect.value === selectedCategoryId) {
+
             await filterProductsByCategory(selectedCategoryId);
+
         }
     }
 }
@@ -1350,7 +1339,9 @@ async function applyCategoryFromURL() {
 // =====================================================
 
 window.applyAIProductFilter = function (products) {
+
     if (!Array.isArray(products)) {
+
         console.error(
             "AI product results must be an array."
         );
@@ -1363,14 +1354,18 @@ window.applyAIProductFilter = function (products) {
     renderProducts(aiFilteredProducts);
 
     if (productGrid) {
+
         productGrid.scrollIntoView({
             behavior: "smooth",
             block: "start"
         });
+
     }
 };
 
+
 window.resetAIProductFilter = function () {
+
     aiFilteredProducts = null;
 
     if (searchInput) {
@@ -1388,8 +1383,11 @@ window.resetAIProductFilter = function () {
     renderProducts(allProducts);
 };
 
+
 window.getBuyNestProducts = function () {
+
     return [...allProducts];
+
 };
 
 
@@ -1398,11 +1396,13 @@ window.getBuyNestProducts = function () {
 // =====================================================
 
 async function addProductToCart(product, button) {
+
     const userId = localStorage.getItem("userId");
 
     const productId = getProductId(product);
 
     if (!userId) {
+
         alert(getLanguageText("loginRequired"));
 
         window.location.href = "customer-login.html";
@@ -1411,6 +1411,7 @@ async function addProductToCart(product, button) {
     }
 
     if (productId == null) {
+
         alert(getLanguageText("missingProductId"));
 
         return;
@@ -1419,10 +1420,13 @@ async function addProductToCart(product, button) {
     const originalText = button.textContent;
 
     button.disabled = true;
+
     button.textContent = getLanguageText("adding");
 
     try {
+
         const response = await fetch(CART_API_URL, {
+
             method: "POST",
 
             headers: {
@@ -1430,6 +1434,7 @@ async function addProductToCart(product, button) {
             },
 
             body: JSON.stringify({
+
                 user: {
                     id: Number(userId)
                 },
@@ -1439,10 +1444,13 @@ async function addProductToCart(product, button) {
                 },
 
                 quantity: 1
+
             })
+
         });
 
         if (!response.ok) {
+
             const errorText = await response.text();
 
             throw new Error(
@@ -1454,10 +1462,13 @@ async function addProductToCart(product, button) {
         button.textContent = getLanguageText("added");
 
         setTimeout(() => {
+
             button.textContent = getLanguageText("addToCart");
+
         }, 1500);
 
     } catch (error) {
+
         console.error(
             "Add to cart error:",
             error
@@ -1468,7 +1479,9 @@ async function addProductToCart(product, button) {
         button.textContent = originalText;
 
     } finally {
+
         button.disabled = false;
+
     }
 }
 
@@ -1487,11 +1500,13 @@ if (
     aiSendButton
 ) {
 
+
     // ---------------------------------------------
     // OPEN AND CLOSE CHAT
     // ---------------------------------------------
 
     function openAIChat() {
+
         aiChatWidget.hidden = false;
 
         aiChatWidget.setAttribute(
@@ -1507,7 +1522,9 @@ if (
         aiChatInput.focus();
     }
 
+
     function closeAIChat() {
+
         aiChatWidget.hidden = true;
 
         aiChatWidget.setAttribute(
@@ -1523,13 +1540,21 @@ if (
         aiChatToggle.focus();
     }
 
+
     aiChatToggle.addEventListener("click", () => {
+
         if (aiChatWidget.hidden) {
+
             openAIChat();
+
         } else {
+
             closeAIChat();
+
         }
+
     });
+
 
     aiChatClose.addEventListener(
         "click",
@@ -1542,12 +1567,11 @@ if (
     // ---------------------------------------------
 
     function addAIMessage(message, sender) {
+
         const bubble = document.createElement("div");
 
         bubble.className = `ai-message ${sender}`;
 
-        // textContent prevents user/backend text from
-        // being interpreted as HTML.
         bubble.textContent = message;
 
         aiChatMessages.appendChild(bubble);
@@ -1564,6 +1588,7 @@ if (
     // ---------------------------------------------
 
     function showAIProducts(products, parentBubble) {
+
         if (
             !Array.isArray(products) ||
             products.length === 0
@@ -1577,6 +1602,7 @@ if (
         productList.className = "ai-product-list";
 
         products.forEach(product => {
+
             const card = document.createElement("article");
 
             card.className = "ai-product-card";
@@ -1584,6 +1610,7 @@ if (
             const imageUrl = getProductImage(product);
 
             if (imageUrl) {
+
                 const image = document.createElement("img");
 
                 image.src = imageUrl;
@@ -1591,6 +1618,7 @@ if (
                 image.loading = "lazy";
 
                 image.addEventListener("error", () => {
+
                     const placeholder =
                         document.createElement("div");
 
@@ -1639,6 +1667,7 @@ if (
             card.appendChild(info);
 
             productList.appendChild(card);
+
         });
 
         parentBubble.appendChild(productList);
@@ -1653,9 +1682,11 @@ if (
     // ---------------------------------------------
 
     function isResetRequest(message) {
+
         const text = message.toLowerCase().trim();
 
         const englishPhrases = [
+
             "show all products",
             "display all products",
             "view all products",
@@ -1667,9 +1698,11 @@ if (
             "reset filters",
             "remove filters",
             "show everything"
+
         ];
 
         const hindiPhrases = [
+
             "सभी उत्पाद दिखाएँ",
             "सभी उत्पाद दिखाओ",
             "सारे उत्पाद दिखाओ",
@@ -1678,9 +1711,11 @@ if (
             "सब कुछ दिखाओ",
             "फ़िल्टर हटाओ",
             "फिल्टर हटाओ"
+
         ];
 
         const teluguPhrases = [
+
             "అన్ని ఉత్పత్తులను చూపించండి",
             "అన్ని ఉత్పత్తులు చూపించు",
             "అన్ని ప్రొడక్ట్స్ చూపించు",
@@ -1689,13 +1724,18 @@ if (
             "అన్నీ చూపించు",
             "ఫిల్టర్లు తీసివేయండి",
             "ఫిల్టర్లు తొలగించండి"
+
         ];
 
         return [
+
             ...englishPhrases,
             ...hindiPhrases,
             ...teluguPhrases
-        ].some(phrase => text.includes(phrase.toLowerCase()));
+
+        ].some(
+            phrase => text.includes(phrase.toLowerCase())
+        );
     }
 
 
@@ -1704,6 +1744,7 @@ if (
     // ---------------------------------------------
 
     async function sendAIShoppingRequest(message) {
+
         const userMessage = message.trim();
 
         if (
@@ -1728,8 +1769,11 @@ if (
             languageText.searching;
 
         try {
-            // Reset requests do not need an API call.
+
+            // RESET REQUEST
+
             if (isResetRequest(userMessage)) {
+
                 window.resetAIProductFilter();
 
                 addAIMessage(
@@ -1740,7 +1784,11 @@ if (
                 return;
             }
 
+
+            // AI API REQUEST
+
             const response = await fetch(AI_API_URL, {
+
                 method: "POST",
 
                 headers: {
@@ -1748,30 +1796,40 @@ if (
                 },
 
                 body: JSON.stringify({
+
                     message: userMessage,
                     language: selectedLanguage
+
                 })
+
             });
+
 
             let data;
 
             try {
+
                 data = await response.json();
+
             } catch {
+
                 throw new Error(
                     languageText.unableToSearch
                 );
+
             }
 
+
             if (!response.ok) {
+
                 throw new Error(
                     data.error ||
                     languageText.unableToSearch
                 );
+
             }
 
-            // The backend must return a localized reply
-            // for the selected language.
+
             const reply = data.reply ||
                 languageText.noMatching;
 
@@ -1780,39 +1838,48 @@ if (
                 "assistant"
             );
 
+
+            // UPDATE MAIN PRODUCT GRID
+
             if (Array.isArray(data.products)) {
-                // Update the main product grid.
+
                 window.applyAIProductFilter(
                     data.products
                 );
 
                 if (data.products.length > 0) {
+
                     showAIProducts(
                         data.products,
                         assistantBubble
                     );
+
                 } else {
+
                     addAIMessage(
                         languageText.noMatching,
                         "assistant"
                     );
+
                 }
 
             } else {
+
                 console.warn(
                     "AI response has no products array:",
                     data
                 );
+
             }
 
-            // -----------------------------------------
-            // SPEAK THE RESPONSE
-            // -----------------------------------------
+
+            // VOICE RESPONSE
 
             if (
                 aiVoiceReplyEnabled &&
                 "speechSynthesis" in window
             ) {
+
                 window.speechSynthesis.cancel();
 
                 const utterance =
@@ -1833,6 +1900,7 @@ if (
             }
 
         } catch (error) {
+
             console.error(
                 "BuyNest AI error:",
                 error
@@ -1846,8 +1914,10 @@ if (
                 error instanceof TypeError ||
                 errorMessage.includes("Failed to fetch")
             ) {
+
                 errorMessage =
                     languageText.unableToConnect;
+
             }
 
             addAIMessage(
@@ -1862,12 +1932,14 @@ if (
             }
 
         } finally {
+
             aiSendButton.disabled = false;
 
             aiSendButton.textContent =
                 getLanguageText("send");
 
             aiChatInput.focus();
+
         }
     }
 
@@ -1877,11 +1949,13 @@ if (
     // ---------------------------------------------
 
     aiChatForm.addEventListener("submit", event => {
+
         event.preventDefault();
 
         sendAIShoppingRequest(
             aiChatInput.value
         );
+
     });
 
 
@@ -1892,34 +1966,48 @@ if (
     document.querySelectorAll(
         "[data-ai-message]"
     ).forEach(button => {
+
         button.addEventListener("click", () => {
+
             const language = getSelectedLanguage();
 
             const messages = {
+
                 en: [
+
                     "Show me products below 50000",
                     "Show me phones below 20000",
                     "Show me laptops above 40000",
                     "Show all products"
+
                 ],
 
                 hi: [
+
                     "मुझे 50000 से कम कीमत वाले उत्पाद दिखाओ",
                     "मुझे 20000 से कम कीमत वाले फोन दिखाओ",
                     "मुझे 40000 से अधिक कीमत वाले लैपटॉप दिखाओ",
                     "सभी उत्पाद दिखाओ"
+
                 ],
 
                 te: [
+
                     "50000 కంటే తక్కువ ధర ఉన్న ఉత్పత్తులను చూపించండి",
                     "20000 కంటే తక్కువ ధర ఉన్న ఫోన్లను చూపించండి",
                     "40000 కంటే ఎక్కువ ధర ఉన్న ల్యాప్‌టాప్‌లను చూపించండి",
                     "అన్ని ఉత్పత్తులను చూపించండి"
+
                 ]
+
             };
 
             const buttons = [
-                ...document.querySelectorAll("[data-ai-message]")
+
+                ...document.querySelectorAll(
+                    "[data-ai-message]"
+                )
+
             ];
 
             const index = buttons.indexOf(button);
@@ -1931,7 +2019,9 @@ if (
             openAIChat();
 
             sendAIShoppingRequest(message);
+
         });
+
     });
 
 
@@ -1949,21 +2039,27 @@ if (
         SpeechRecognition &&
         aiVoiceButton
     ) {
+
         recognition = new SpeechRecognition();
 
         recognition.continuous = false;
 
         recognition.interimResults = false;
 
+
         aiVoiceButton.addEventListener("click", () => {
+
             try {
+
                 recognition.lang = getSpeechLanguage();
 
                 aiVoiceReplyEnabled = true;
 
                 if (aiVoiceStatus) {
+
                     aiVoiceStatus.textContent =
                         getLanguageText("voiceListening");
+
                 }
 
                 aiVoiceButton.classList.add("listening");
@@ -1971,33 +2067,40 @@ if (
                 recognition.start();
 
             } catch (error) {
+
                 console.error(
                     "Voice recognition error:",
                     error
                 );
 
                 if (aiVoiceStatus) {
+
                     aiVoiceStatus.textContent =
                         getLanguageText("voiceError");
+
                 }
             }
         });
 
+
         recognition.addEventListener("result", event => {
+
             const transcript =
                 event.results[0][0].transcript.trim();
 
             aiChatInput.value = transcript;
 
             if (aiVoiceStatus) {
-                aiVoiceStatus.textContent =
-                    transcript;
+                aiVoiceStatus.textContent = transcript;
             }
 
             sendAIShoppingRequest(transcript);
+
         });
 
+
         recognition.addEventListener("error", event => {
+
             aiVoiceReplyEnabled = false;
 
             aiVoiceButton.classList.remove("listening");
@@ -2007,20 +2110,27 @@ if (
             }
 
             if (event.error === "not-allowed") {
+
                 aiVoiceStatus.textContent =
                     getLanguageText("voiceDenied");
 
             } else if (event.error === "no-speech") {
+
                 aiVoiceStatus.textContent =
                     getLanguageText("voiceNoSpeech");
 
             } else {
+
                 aiVoiceStatus.textContent =
                     getLanguageText("voiceError");
+
             }
+
         });
 
+
         recognition.addEventListener("end", () => {
+
             aiVoiceButton.classList.remove("listening");
 
             if (
@@ -2028,18 +2138,27 @@ if (
                 aiVoiceStatus.textContent ===
                     getLanguageText("voiceListening")
             ) {
+
                 aiVoiceStatus.textContent =
                     getLanguageText("voiceFinished");
+
             }
+
         });
 
     } else if (aiVoiceButton) {
+
         aiVoiceButton.addEventListener("click", () => {
+
             if (aiVoiceStatus) {
+
                 aiVoiceStatus.textContent =
                     getLanguageText("voiceUnsupported");
+
             }
+
         });
+
     }
 
 }
@@ -2050,19 +2169,23 @@ if (
 // =====================================================
 
 if (aiLanguage) {
+
     aiLanguage.addEventListener("change", () => {
+
         updateAssistantLanguage();
 
-        // Change the initial greeting if the user has
-        // not started a conversation.
         if (
             aiChatMessages &&
             aiChatMessages.children.length === 1 &&
             aiChatMessages.firstElementChild?.dataset.initialGreeting === "true"
         ) {
+
             updateAssistantLanguage();
+
         }
+
     });
+
 }
 
 
@@ -2071,6 +2194,7 @@ if (aiLanguage) {
 // =====================================================
 
 function initializeAIGreeting() {
+
     if (!aiChatMessages) {
         return;
     }
@@ -2090,16 +2214,21 @@ function initializeAIGreeting() {
     initialBubble.replaceChildren();
 
     [
+
         languageText.greeting,
         languageText.introduction,
         languageText.example
+
     ].forEach(message => {
+
         const paragraph = document.createElement("p");
 
         paragraph.textContent = message;
 
         initialBubble.appendChild(paragraph);
+
     });
+
 }
 
 
@@ -2108,16 +2237,20 @@ function initializeAIGreeting() {
 // =====================================================
 
 async function initializeProductPage() {
+
     updateAssistantLanguage();
 
     initializeAIGreeting();
 
     await Promise.all([
+
         loadCategories(),
         loadProducts()
+
     ]);
 
     await applyCategoryFromURL();
+
 }
 
 initializeProductPage();
