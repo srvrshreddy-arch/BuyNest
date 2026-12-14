@@ -18,7 +18,7 @@ console.log("Order ID:", orderId);
 // =====================================================
 
 const GET_ORDER_API =
-    "https://buynest-xxxx.onrender.com/getorder/";
+    "https://YOUR_ACTUAL_SUBDOMAIN.onrender.com/getorder/";
 
 // =====================================================
 // HTML ELEMENTS

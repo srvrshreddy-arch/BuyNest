@@ -2,7 +2,7 @@
 // BASE URL
 // =====================================================
 
-const BASE_URL = "https://buynest-xxxx.onrender.com";
+const BASE_URL = "https://YOUR_ACTUAL_SUBDOMAIN.onrender.com";
 
 
 // =====================================================
