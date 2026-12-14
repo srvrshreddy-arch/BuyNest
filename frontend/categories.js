@@ -1,6 +1,6 @@
 "use strict";
 
-const API_URL = "https://YOUR_ACTUAL_SUBDOMAIN.onrender.com/getCategories";
+const API_URL = "https://buynest-t8ej.onrender.com/getCategories";
 
 const categoryGrid = document.getElementById("categoryGrid");
 

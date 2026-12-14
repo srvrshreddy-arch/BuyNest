@@ -14,7 +14,7 @@ const BACKEND_URL =
     window.location.hostname === "localhost" ||
     window.location.hostname === "127.0.0.1"
         ? "http://localhost:8080"
-        : "https://YOUR_ACTUAL_SUBDOMAIN.onrender.com";
+        : "https://buynest-t8ej.onrender.com";
 
 const PRODUCT_API_URL =
     `${BACKEND_URL}/getProducts`;

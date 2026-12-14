@@ -3,7 +3,7 @@
 // =====================================================
 
 const API_BASE_URL =
-    "https://YOUR_ACTUAL_SUBDOMAIN.onrender.com";
+    "https://buynest-t8ej.onrender.com";
 
 const API_URL =
     API_BASE_URL + "/getProducts";
