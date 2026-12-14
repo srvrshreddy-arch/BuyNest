@@ -56,7 +56,7 @@ const user = {
 // SAVE USER
 // =========================
 try {
-    const response = await fetch("https://YOUR_NEW_BACKEND_URL/saveUser", {
+    const response = await fetch("https://buynest-xxxx.onrender.com/saveUser", {
         method: "POST",
         headers: {
             "Content-Type": "application/json"

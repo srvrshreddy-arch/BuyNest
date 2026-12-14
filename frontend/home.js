@@ -161,7 +161,7 @@ async function addToCart(productId) {
 
         const response =
             await fetch(
-                "https://YOUR_NEW_BACKEND_URL/saveCartitem",
+                "https://buynest-xxxx.onrender.com/saveCartitem",
                 {
 
                     method: "POST",

@@ -3,7 +3,7 @@
 // =====================================================
 
 const BASE_URL =
-    "https://YOUR_NEW_BACKEND_URL";
+    "https://buynest-xxxx.onrender.com";
 
 const SAVE_ORDER_API =
     `${BASE_URL}/saveorder`;

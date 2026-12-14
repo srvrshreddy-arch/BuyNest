@@ -2,7 +2,7 @@
 // ADMIN DASHBOARD
 // ===============================
 
-const BASE_URL = "https://YOUR_NEW_BACKEND_URL";
+const BASE_URL = "https://buynest-xxxx.onrender.com";
 
 
 // ===============================
