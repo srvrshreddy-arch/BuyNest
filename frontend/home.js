@@ -161,7 +161,7 @@ async function addToCart(productId) {
 
         const response =
             await fetch(
-                "http://localhost:8080/saveCartitem",
+                "https://YOUR_NEW_BACKEND_URL/saveCartitem",
                 {
 
                     method: "POST",

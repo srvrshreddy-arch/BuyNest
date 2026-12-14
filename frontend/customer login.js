@@ -85,7 +85,7 @@ form.addEventListener("submit", async function (event) {
 
         const response = await fetch(
 
-            "https://buynest-backend-p1s9.onrender.com/login",
+            "https://YOUR_NEW_BACKEND_URL/login",
 
             {
 

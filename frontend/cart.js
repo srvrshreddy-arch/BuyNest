@@ -13,7 +13,7 @@ const USER_ID =
 // ===============================
 
 const BASE_URL =
-    "https://buynest-backend-p1s9.onrender.com";
+    "https://YOUR_NEW_BACKEND_URL";
 
 const CART_ITEMS_API =
     BASE_URL +

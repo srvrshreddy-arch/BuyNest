@@ -18,7 +18,7 @@ console.log("Order ID:", orderId);
 // =====================================================
 
 const GET_ORDER_API =
-    "https://buynest-backend-p1s9.onrender.com/getorder/";
+    "https://YOUR_NEW_BACKEND_URL/getorder/";
 
 // =====================================================
 // HTML ELEMENTS

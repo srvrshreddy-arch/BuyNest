@@ -1,4 +1,4 @@
-const BASE_URL = "https://buynest-backend-p1s9.onrender.com";
+const BASE_URL = "https://YOUR_NEW_BACKEND_URL";
 
 document
     .getElementById("adminLoginForm")
